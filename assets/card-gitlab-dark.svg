@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="66" viewBox="0 0 284 66" fill="none" role="img" aria-label="GitLab - rodrygo.c.garcia">
+  <defs><style>.s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; } .m { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }</style></defs>
+  <rect x="0.75" y="0.75" width="282.5" height="64.5" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.2" />
+  <rect x="14" y="15" width="36" height="36" rx="9" fill="#FC6D26" fill-opacity="0.16" stroke="#FC6D26" stroke-opacity="0.45" />
+  <path d="M32 41L35.2 31.2H28.8L32 41Z" fill="#E24329" />
+  <path d="M32 41L28.8 31.2H24.3L32 41Z" fill="#FC6D26" />
+  <path d="M24.3 31.2L23.3 34.3C23.2 34.6 23.3 35 23.6 35.2L32 41L24.3 31.2Z" fill="#FCA326" />
+  <path d="M24.3 31.2H28.8L26.9 25.3C26.8 25 26.3 25 26.2 25.3L24.3 31.2Z" fill="#E24329" />
+  <path d="M32 41L35.2 31.2H39.7L32 41Z" fill="#FC6D26" />
+  <path d="M39.7 31.2L40.7 34.3C40.8 34.6 40.7 35 40.4 35.2L32 41L39.7 31.2Z" fill="#FCA326" />
+  <path d="M39.7 31.2H35.2L37.1 25.3C37.2 25 37.7 25 37.8 25.3L39.7 31.2Z" fill="#E24329" />
+  <text x="62" y="29" fill="#f8fafc" font-size="13.5" font-weight="600" class="s">GitLab</text>
+  <text x="62" y="47" fill="#94a3b8" font-size="11.5" class="m">rodrygo.c.garcia</text>
+  <path d="M258 29L264 23M264 23H259M264 23V28" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

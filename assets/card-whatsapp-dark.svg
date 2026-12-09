@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="66" viewBox="0 0 284 66" fill="none" role="img" aria-label="WhatsApp - +591 72874676">
+  <defs><style>.s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; } .m { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }</style></defs>
+  <rect x="0.75" y="0.75" width="282.5" height="64.5" rx="12" fill="#0f172a" stroke="#10b981" stroke-opacity="0.4" stroke-width="1.2" />
+  <rect x="14" y="15" width="36" height="36" rx="9" fill="#22c55e" fill-opacity="0.16" stroke="#22c55e" stroke-opacity="0.45" />
+  <path d="M32 24.5C27.3 24.5 23.5 28.2 23.5 32.8C23.5 34.4 24 36 24.9 37.3L24 41L27.8 40C29.1 40.7 30.5 41.1 32 41.1C36.7 41.1 40.5 37.4 40.5 32.8C40.5 28.2 36.7 24.5 32 24.5Z" stroke="#4ade80" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M29.4 29.8C29.1 29.8 28.8 30 28.7 30.3C28.5 30.8 28.6 31.8 29.4 33C30.3 34.4 31.7 35.4 33.2 35.9C33.8 36.1 34.3 36 34.7 35.6C35 35.3 35.1 34.8 34.8 34.5L33.9 33.9C33.7 33.8 33.4 33.8 33.2 34L32.8 34.4C32.2 34.1 31.3 33.4 30.9 32.6L31.3 32.1C31.5 31.9 31.5 31.6 31.4 31.4L30.8 30.2C30.6 29.9 30.2 29.8 29.4 29.8Z" fill="#4ade80" />
+  <text x="62" y="29" fill="#f8fafc" font-size="13.5" font-weight="600" class="s">WhatsApp</text>
+  <text x="62" y="47" fill="#94a3b8" font-size="11.5" class="m">+591 72874676</text>
+  <path d="M258 29L264 23M264 23H259M264 23V28" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

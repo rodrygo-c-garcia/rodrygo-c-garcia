@@ -99,15 +99,11 @@ Software Engineer with **3+ years of experience** designing and shipping web pro
 
 ## `03` · Daily Environment
 
-**Arch Linux + Hyprland** is my daily workspace — keyboard-driven, reproducible, and paired with **AI agents, MCP tools, and structured workflows** to research, design, and verify systems without losing engineering control.
-
-<details>
-<summary><strong>Preview my Arch Linux + Hyprland workspace</strong></summary>
-<br />
 <p align="center">
-  <img src="assets/251217_10h53m14s_screenshot.png" width="100%" alt="Arch Linux and Hyprland development workspace" />
+  <img src="assets/hyprland-workspace.webp" width="100%" alt="Arch Linux and Hyprland development workspace" />
 </p>
-</details>
+
+**Arch Linux + Hyprland** is my daily workspace — keyboard-driven, reproducible, and paired with **AI agents, MCP tools, and structured workflows** to research, design, and verify systems without losing engineering control.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
@@ -116,13 +112,18 @@ Software Engineer with **3+ years of experience** designing and shipping web pro
 
 ## `04` · Connect & Read
 
-Available for **software engineering roles, technical collaborations, and selected projects** (based in **Bolivia · UTC-4**).
+Available for **software engineering roles, technical collaborations, and selected projects** · Based in **Bolivia (UTC-4)**.
 
-| Channel | Link | Purpose |
-| :--- | :--- | :--- |
-| **Website & Case Studies** | [rodrigocgarcia.dev](https://rodrigocgarcia.dev/) | Portfolio, architecture case studies, and full background |
-| **LinkedIn** | [linkedin.com/in/ariel-c-garcia](https://www.linkedin.com/in/ariel-c-garcia) | Professional profile and roles |
-| **GitLab** | [gitlab.com/rodrygo.c.garcia](https://gitlab.com/rodrygo.c.garcia) | Additional repositories and CI/CD work |
-| **Medium** | [@rodrygocgarcia](https://medium.com/@rodrygocgarcia) | Technical articles and engineering notes |
-| **Email** | [colqueariel023@gmail.com](mailto:colqueariel023@gmail.com) | Direct inquiries |
-| **WhatsApp** | [+591 72874676](https://wa.me/59172874676) | Fast direct messaging |
+<div align="center">
+
+<p align="center">
+  <a href="https://rodrigocgarcia.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-website-light.svg" /><img src="assets/card-website-dark.svg" width="284" height="66" alt="Website & Case Studies — rodrigocgarcia.dev" /></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ariel-c-garcia"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-linkedin-light.svg" /><img src="assets/card-linkedin-dark.svg" width="284" height="66" alt="LinkedIn — ariel-c-garcia" /></picture></a>&nbsp;
+  <a href="https://gitlab.com/rodrygo.c.garcia"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-gitlab-light.svg" /><img src="assets/card-gitlab-dark.svg" width="284" height="66" alt="GitLab — rodrygo.c.garcia" /></picture></a>
+  <br />
+  <a href="https://medium.com/@rodrygocgarcia"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-medium-light.svg" /><img src="assets/card-medium-dark.svg" width="284" height="66" alt="Medium — @rodrygocgarcia" /></picture></a>&nbsp;
+  <a href="mailto:colqueariel023@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-email-light.svg" /><img src="assets/card-email-dark.svg" width="284" height="66" alt="Email — colqueariel023@gmail.com" /></picture></a>&nbsp;
+  <a href="https://wa.me/59172874676"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-whatsapp-light.svg" /><img src="assets/card-whatsapp-dark.svg" width="284" height="66" alt="WhatsApp — +591 72874676" /></picture></a>
+</p>
+
+</div>
