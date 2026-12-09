@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="38" viewBox="0 0 112 38" fill="none" role="img" aria-label="GitLab">
+  <defs>
+    <style>.txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0.75" y="0.75" width="110.5" height="36.5" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.2" />
+  <path d="M22 26.2L24.8 17.6H19.2L22 26.2Z" fill="#E24329" />
+  <path d="M22 26.2L19.2 17.6H15.2L22 26.2Z" fill="#FC6D26" />
+  <path d="M15.2 17.6L14.3 20.3C14.2 20.6 14.3 20.9 14.6 21.1L22 26.2L15.2 17.6Z" fill="#FCA326" />
+  <path d="M15.2 17.6H19.2L17.5 12.3C17.4 12 17 12 16.9 12.3L15.2 17.6Z" fill="#E24329" />
+  <path d="M22 26.2L24.8 17.6H28.8L22 26.2Z" fill="#FC6D26" />
+  <path d="M28.8 17.6L29.7 20.3C29.8 20.6 29.7 20.9 29.4 21.1L22 26.2L28.8 17.6Z" fill="#FCA326" />
+  <path d="M28.8 17.6H24.8L26.5 12.3C26.6 12 27 12 27.1 12.3L28.8 17.6Z" fill="#E24329" />
+  <text x="38" y="23.5" fill="#e2e8f0" font-size="13" font-weight="600" class="txt">GitLab</text>
+</svg>

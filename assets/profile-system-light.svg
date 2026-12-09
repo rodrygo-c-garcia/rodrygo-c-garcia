@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 252" fill="none" role="img" aria-label="profile.system_ - Engineering Overview">
+  <defs>
+    <linearGradient id="sysBgLight" x1="0" y1="0" x2="900" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8fafc" />
+    </linearGradient>
+    <linearGradient id="scanGradL" x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="sysClipL">
+      <rect x="1" y="1" width="898" height="250" rx="14" />
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .scanline { animation: scanMove 9s linear infinite; }
+      .blink { animation: curBlink 1.1s step-end infinite; }
+      @keyframes scanMove {
+        0% { transform: translateY(42px); }
+        100% { transform: translateY(255px); }
+      }
+      @keyframes curBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .scanline, .blink { animation: none !important; }
+        .scanline { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#sysClipL)">
+    <rect x="1" y="1" width="898" height="250" rx="14" fill="url(#sysBgLight)" />
+    <rect x="1" y="0" width="898" height="48" fill="url(#scanGradL)" class="scanline" />
+
+    <rect x="1" y="1" width="898" height="40" fill="#f1f5f9" />
+    <line x1="1" y1="41" x2="899" y2="41" stroke="#cbd5e1" stroke-width="1" />
+
+    <circle cx="24" cy="21" r="4.5" fill="#94a3b8" />
+    <circle cx="40" cy="21" r="4.5" fill="#94a3b8" />
+    <circle cx="56" cy="21" r="4.5" fill="#94a3b8" />
+    <text x="76" y="25" fill="#0f172a" font-size="12.5" font-weight="600" class="mono">profile.system_</text>
+
+    <rect x="698" y="10" width="180" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+    <circle cx="712" cy="21" r="3.5" fill="#0284c7" />
+    <text x="723" y="25" fill="#475569" font-size="11" class="mono">Arch Linux · Hyprland</text>
+
+    <text x="28" y="72" fill="#94a3b8" font-size="12" class="mono">01</text>
+    <text x="60" y="72" fill="#6d28d9" font-size="13" font-weight="600" class="mono">role</text>
+    <text x="196" y="72" fill="#94a3b8" font-size="13" class="mono">=</text>
+    <text x="220" y="72" fill="#1e293b" font-size="13" class="mono">"Software Engineer (3+ years experience)"</text>
+
+    <text x="28" y="101" fill="#94a3b8" font-size="12" class="mono">02</text>
+    <text x="60" y="101" fill="#6d28d9" font-size="13" font-weight="600" class="mono">focus</text>
+    <text x="196" y="101" fill="#94a3b8" font-size="13" class="mono">=</text>
+    <text x="220" y="101" fill="#0369a1" font-size="13" class="mono">["Backend", "Software Architecture", "DevOps", "AI Workflows"]</text>
+
+    <text x="28" y="130" fill="#94a3b8" font-size="12" class="mono">03</text>
+    <text x="60" y="130" fill="#6d28d9" font-size="13" font-weight="600" class="mono">architecture</text>
+    <text x="196" y="130" fill="#94a3b8" font-size="13" class="mono">=</text>
+    <text x="220" y="130" fill="#1e293b" font-size="13" class="mono">"Modular Monolith · Hexagonal / Clean · Multi-Tenant SaaS"</text>
+
+    <text x="28" y="159" fill="#94a3b8" font-size="12" class="mono">04</text>
+    <text x="60" y="159" fill="#6d28d9" font-size="13" font-weight="600" class="mono">delivery</text>
+    <text x="196" y="159" fill="#94a3b8" font-size="13" class="mono">=</text>
+    <text x="220" y="159" fill="#1e293b" font-size="13" class="mono">"APIs (REST, GraphQL, SOAP), Docker, CI/CD &amp; Full-Stack UI"</text>
+
+    <text x="28" y="188" fill="#94a3b8" font-size="12" class="mono">05</text>
+    <text x="60" y="188" fill="#6d28d9" font-size="13" font-weight="600" class="mono">ai_practice</text>
+    <text x="196" y="188" fill="#94a3b8" font-size="13" class="mono">=</text>
+    <text x="220" y="188" fill="#1e293b" font-size="13" class="mono">"Agentic Workflows · MCP Integrations · RAG / LLM Systems"</text>
+
+    <text x="28" y="217" fill="#94a3b8" font-size="12" class="mono">06</text>
+    <text x="60" y="217" fill="#6d28d9" font-size="13" font-weight="600" class="mono">status</text>
+    <text x="196" y="217" fill="#94a3b8" font-size="13" class="mono">=</text>
+    <text x="220" y="217" fill="#047857" font-size="13" class="mono">"Open to engineering roles, technical collaborations &amp; projects"</text>
+
+    <text x="802" y="236" fill="#64748b" font-size="11.5" class="mono">&gt;_ ready</text>
+    <rect x="868" y="225" width="7" height="13" rx="1" fill="#059669" class="blink" />
+  </g>
+
+  <rect x="1" y="1" width="898" height="250" rx="14" stroke="#cbd5e1" stroke-width="1.2" />
+</svg>

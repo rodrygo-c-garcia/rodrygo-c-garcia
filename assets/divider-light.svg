@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 12" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="divSweepLight" x1="0" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="divClipL">
+      <rect x="0" y="5" width="900" height="2" rx="1" />
+    </clipPath>
+    <style>
+      .sweep { animation: sweepMove 5.5s ease-in-out infinite; }
+      @keyframes sweepMove {
+        0% { transform: translateX(-200px); }
+        100% { transform: translateX(920px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sweep { animation: none !important; opacity: 0; }
+      }
+    </style>
+  </defs>
+  <rect x="0" y="5.5" width="900" height="1" fill="#cbd5e1" />
+  <g clip-path="url(#divClipL)">
+    <rect x="0" y="5" width="200" height="2" fill="url(#divSweepLight)" class="sweep" />
+  </g>
+</svg>
